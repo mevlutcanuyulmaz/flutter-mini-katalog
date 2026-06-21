@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "AuraPhone 15 Pro",
+    "category": "Telefon",
+    "price": 64999,
+    "rating": 4.8,
+    "image": "assets/images/p1.png",
+    "description": "6.7 inç Super Retina ekran, A17 işlemci ve 48MP üçlü kamera sistemi. Titanyum gövde ile hem hafif hem dayanıklı. Gün boyu süren batarya ömrü."
+  },
+  {
+    "id": 2,
+    "name": "SoundBuds Pro",
+    "category": "Kulaklık",
+    "price": 4999,
+    "rating": 4.6,
+    "image": "assets/images/p2.png",
+    "description": "Aktif gürültü engelleme özellikli kablosuz kulaklık. 30 saate kadar pil ömrü, şeffaflık modu ve uzamsal ses desteği ile zengin bir dinleme deneyimi."
+  },
+  {
+    "id": 3,
+    "name": "ProBook 14",
+    "category": "Laptop",
+    "price": 89999,
+    "rating": 4.9,
+    "image": "assets/images/p3.png",
+    "description": "14 inç Liquid Retina ekran, 16GB RAM ve 512GB SSD. Sessiz, fansız tasarım ve 18 saate varan pil ömrü ile profesyonel iş yükleri için ideal."
+  },
+  {
+    "id": 4,
+    "name": "TabPad Air",
+    "category": "Tablet",
+    "price": 24999,
+    "rating": 4.5,
+    "image": "assets/images/p4.png",
+    "description": "10.9 inç tablet, kalem desteği ve güçlü işlemcisiyle çizim, not alma ve medya tüketimi için mükemmel. İnce ve taşınabilir tasarım."
+  },
+  {
+    "id": 5,
+    "name": "PulseWatch 9",
+    "category": "Saat",
+    "price": 14999,
+    "rating": 4.7,
+    "image": "assets/images/p5.png",
+    "description": "Kalp ritmi, kan oksijeni ve uyku takibi yapan akıllı saat. Her zaman açık ekran, suya dayanıklılık ve geniş kadran seçenekleri."
+  },
+  {
+    "id": 6,
+    "name": "EchoPod Mini",
+    "category": "Hoparlör",
+    "price": 2999,
+    "rating": 4.4,
+    "image": "assets/images/p6.png",
+    "description": "Kompakt akıllı hoparlör. 360 derece zengin ses, sesli asistan desteği ve çok odalı müzik özelliği ile evinizin her köşesine ses taşıyın."
+  },
+  {
+    "id": 7,
+    "name": "VisionCam 4K",
+    "category": "Kamera",
+    "price": 19999,
+    "rating": 4.6,
+    "image": "assets/images/p7.png",
+    "description": "4K çözünürlükte video kayıt, optik görüntü sabitleme ve geniş açı lens. Vlog ve içerik üretimi için hafif ve güçlü bir aksiyon kamerası."
+  },
+  {
+    "id": 8,
+    "name": "PowerCore 20K",
+    "category": "Aksesuar",
+    "price": 1299,
+    "rating": 4.3,
+    "image": "assets/images/p8.png",
+    "description": "20.000 mAh taşınabilir şarj cihazı. Hızlı şarj desteği, iki USB çıkışı ve telefonunuzu 4 kez şarj edebilecek yüksek kapasite."
+  }
+]
